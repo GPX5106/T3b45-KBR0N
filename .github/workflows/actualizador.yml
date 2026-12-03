@@ -9,6 +9,9 @@ env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
   URL_EXCEL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vSl7QoufNmMoMeG-SyeB5KaqDupbAYtg_675LcwbYSQGT2JKUdXo2F_aqFRkDzBurNUH39DFSRfeG7b/pub?gid=2124629301&single=true&output=csv"
 
+  # NUEVA URL DE LA LISTA MAESTRA
+  URL_MAESTRA: "https://k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs.ipns.inbrowser.link/hashes_acestream.m3u"
+
   # NEW ERA DESACTIVADO
   # URL_NEWERA: "https://inbrowser.link/ipns/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/hashes.m3u"
   # URL_NEWERA_ACE: "https://k2k4r8lm8tkmuxbc8lkmq1in3v0oya1p6pe9o5bu0hu30br5ko08k2gb.ipns.dweb.link/data/listas/lista_fuera_iptv.m3u"
@@ -27,8 +30,21 @@ jobs:
       - name: Procesar Listas
         run: |
           # 1. Descargar la lista maestra y el CSV
-          curl -L --retry 3 "https://ipfs.bytokyo.dpdns.org/k51qzi5uqu5dh5qej4b9wlcr5i6vhc7rcfkekhrxqek5c9lk6gdaiik820fecs/hashes.m3u" -o maestra.m3u || curl -L "https://cloudflare-ipfs.com/ipns/k51qzi5uqu5di462t7j4vu4akwfhvtjhy88qbupktvoacqfqe9uforjvhyi4wr/hashes.m3u" -o maestra.m3u
-          curl -L --retry 3 "$URL_EXCEL" -o usuarios.csv
+          echo "Descargando lista maestra..."
+
+          curl -fL --retry 3 --retry-all-errors \
+            --connect-timeout 20 --max-time 120 \
+            "$URL_MAESTRA" -o maestra.m3u
+
+          # Comprobar que la descarga es una lista M3U válida
+          if [ ! -s maestra.m3u ] || ! grep -q '#EXTM3U' maestra.m3u; then
+            echo "ERROR: La lista maestra no se ha descargado correctamente."
+            exit 1
+          fi
+
+          echo "Lista maestra descargada correctamente."
+
+          curl -fL --retry 3 --retry-all-errors "$URL_EXCEL" -o usuarios.csv
 
           mkdir -p temp_listas
           AHORA=$(date +%s)
