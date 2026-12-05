@@ -1,3 +1,4 @@
+
 name: Actualizar Listas Diariamente
 
 on:
@@ -19,8 +20,10 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     permissions:
       contents: write
+
     steps:
       - name: Checkout del repositorio
         uses: actions/checkout@v4
@@ -29,6 +32,7 @@ jobs:
 
       - name: Procesar Listas
         run: |
+
           # 1. Descargar la lista maestra y el CSV
           echo "Descargando lista maestra..."
 
@@ -44,6 +48,45 @@ jobs:
 
           echo "Lista maestra descargada correctamente."
 
+          # 1.1 ELIMINAR EMOJIS DE LOS NOMBRES DE LOS CANALES
+          # Se conserva todo lo demás: enlaces, IDs, grupos y resoluciones.
+          python3 - <<'PY'
+          import re
+
+          archivo = "maestra.m3u"
+
+          emoji = re.compile(
+              "["
+              "\\U0001F000-\\U0001FAFF"
+              "\\U00002600-\\U000027BF"
+              "\\U0001F1E6-\\U0001F1FF"
+              "\\U0001F3FB-\\U0001F3FF"
+              "\\uFE0F"
+              "\\u200D"
+              "\\u20E3"
+              "]+"
+          )
+
+          with open(archivo, "r", encoding="utf-8") as f:
+              lineas = f.readlines()
+
+          resultado = []
+
+          for linea in lineas:
+              if linea.startswith("#EXTINF:") and "," in linea:
+                  cabecera, nombre = linea.split(",", 1)
+                  nombre = emoji.sub("", nombre)
+                  linea = cabecera + "," + nombre
+
+              resultado.append(linea)
+
+          with open(archivo, "w", encoding="utf-8") as f:
+              f.writelines(resultado)
+
+          print("Emojis eliminados de los nombres de canales.")
+          PY
+
+          # Descargar CSV de usuarios
           curl -fL --retry 3 --retry-all-errors "$URL_EXCEL" -o usuarios.csv
 
           mkdir -p temp_listas
@@ -93,6 +136,7 @@ jobs:
                 MSG="🚀 <b>¡Nueva alta: ${USER}!</b>%0A📅 <b>Vence:</b> ${FECHA_FIN}%0A%0A🏠 <b>LOCAL:</b> <code>${URL_L}</code>%0A☁️ <b>SERVI:</b> <code>${URL_S}</code>"
                 curl -s -X POST "https://api.telegram.org/bot${{ secrets.TELEGRAM_TOKEN }}/sendMessage" -d "chat_id=${{ secrets.TELEGRAM_CHAT_ID }}" -d "text=${MSG}" -d "parse_mode=HTML"
               fi
+
             else
               # === USUARIO CADUCADO ===
               if [ -f "$FILE_LOCAL" ] && [ ! -f "${USER}.vence" ]; then
