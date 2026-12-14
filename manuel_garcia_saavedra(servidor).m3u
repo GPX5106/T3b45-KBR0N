@@ -2,7 +2,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
-# ACTUALIZADO: 08/12/2026
+# ACTUALIZADO: 13/12/2026
 # CATEGORÍAS: 26
 # TOTAL ENTRADAS: 319 (306 Acestream + 13 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
@@ -10,21 +10,23 @@
 # IMPORTACIÓN: Sport TV by TokyoGhoull; hashes nuevos añadidos y duplicados exactos omitidos
 
 # ===== FÚTBOL | LALIGA =====
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 1080p · Enlace 1
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 1080p · Enlace 1
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 720p ** · Enlace 2
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · ⭐ · Enlace 2
+acestream://d617b21308586dd2e7519d100908373e016d10d6
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 720p ** · Enlace 3
 acestream://819b5627494a7830591ed7b995268315edcc7d0a
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 720p ** · Enlace 3
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 720p ** · Enlace 4
 acestream://6e77ccae02c587835822318eb4a7ea18e80d9cd5
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 1080p * · Enlace 4
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 1080p * · Enlace 5
 acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 1080p · Enlace 5
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 1080p · Enlace 6
 acestream://ff0999e4e6bfed81fc236b2a8283be63a0ba03f6
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 1080p · Enlace 6
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 1080p · Enlace 7
 acestream://330f62a0032b8fa6de9c4ff10ec307f3c9a64bba
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 720p · Enlace 7
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 720p · Enlace 8
 acestream://7c11e2a3b65de18c1462c8d8d97d2370ceea6d7f
-#EXTINF:-1 tvg-id="DAZN LaLiga" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga · 720p · Enlace 8
+#EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 720p · Enlace 9
 acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga · 1080p * · Enlace 1
 acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
@@ -32,7 +34,7 @@ acestream://31c19ffb3472c289c5bbbbc174449c8ed0d19e38
 acestream://076fcd76a8a57177547bc34f949a161f541168c6
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga · 1080p ** · Enlace 3
 acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c
-#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga · 1080p * · Enlace 4
+#EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga · 1080p * · Enlace 4 · Estella
 acestream://a0b794839c3d095ad594139b0b349169b7ea9e19
 #EXTINF:-1 tvg-id="M+ LaLiga" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga · 720p * · Enlace 5
 acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49
@@ -252,6 +254,12 @@ acestream://b6e789be7b85bc63b7508cbe01a78c3722ec7aff
 acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
 
 # ===== FÚTBOL | INTERNACIONAL =====
+#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | INTERNACIONAL", Sky Sports LaLiga · 1080p
+acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
+#EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL", Sky Sports Football [UK] · Enlace adicional
+acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", SkySP PL [UK] · Enlace adicional
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="FÚTBOL | INTERNACIONAL", beIN Sports 3 TR · 720p * · Enlace 1
 acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", Polsat Sport Premium 2 PL
@@ -260,16 +268,10 @@ acestream://3147c586346aee00c005d1caa55204d38678c95f
 acestream://ffbf8c687c788d9a1a7c651e24802ee773ff3f04
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", MATCH! Football 2
 acestream://8442b5c7c99e5af57c2c40c1e28153072968988a
-#EXTINF:-1 tvg-id="Sky Sports LaLiga" tvg-logo="https://tvprofil.com/img/kanali-logo/Sky_Sports_Arena_GB_logo.png?1734015005" group-title="FÚTBOL | INTERNACIONAL", Sky Sports LaLiga · 1080p
-acestream://6feb1c417a2b6c538245bb28f9985c4e49214c37
 #EXTINF:-1 tvg-id="Okko" group-title="FÚTBOL | INTERNACIONAL", Okko · Bayern de Múnich - Paderborn
 acestream://bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c
 #EXTINF:-1 tvg-id="Okko" group-title="FÚTBOL | INTERNACIONAL", Okko · Toulouse - PSG
 acestream://aca05dc506242324c1727525d0535ceda24f8dea
-#EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL", Sky Sports Football [UK] · Enlace adicional
-acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
-#EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", SkySP PL [UK] · Enlace adicional
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", Матч! Футбол 1 ( original ) [RU] · Enlace adicional
 acestream://b28db77c5084da7993395d77df96c30bb134f0a9
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", Матч! Футбол 3 ( original ) [RU] · Enlace adicional
