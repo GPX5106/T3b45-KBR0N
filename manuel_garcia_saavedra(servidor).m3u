@@ -3,8 +3,8 @@
 #EXTVLCOPT:network-caching=1000
 
 # ACTUALIZADO: 27/12/2026
-# CATEGORÍAS: 26
-# TOTAL ENTRADAS: 381 (369 Acestream + 12 HTTP)
+# CATEGORÍAS: 27
+# TOTAL ENTRADAS: 412 (400 Acestream + 12 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
 # ORGANIZACIÓN: bloques contiguos por categoría temática
 # IMPORTACIÓN: enlaces M+ y canales internacionales añadidos como pendientes (?)
@@ -354,6 +354,16 @@ acestream://c077065de8837b84c0caec11f67ee7ad7141e3c5
 acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", SkySP PL [UK] · Enlace adicional
 acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | INTERNACIONAL", Sky Sports Main Event [UK] · Enlace adicional
+acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-id="DAZN 1 España" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | INTERNACIONAL", DAZN 1 España ⭐
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-id="DAZN 1 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | INTERNACIONAL", DAZN 1 Portugal ⭐
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-id="DAZN 1 Alemania" group-title="FÚTBOL | INTERNACIONAL", DAZN 1 Alemania · ? · Enlace 1 ⭐
+acestream://897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-id="DAZN 2 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | INTERNACIONAL", DAZN 2 Portugal · Enlace adicional ⭐
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 #EXTINF:-1 tvg-id="beIN Sports 3 TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="FÚTBOL | INTERNACIONAL", beIN Sports 3 TR · 720p * · Enlace 1
 acestream://a782c192e3b091ca9ecdd84a566ca06da4d6c1e1
 #EXTINF:-1 group-title="FÚTBOL | INTERNACIONAL", Polsat Sport Premium 2 PL
@@ -373,15 +383,17 @@ acestream://b6baa046075d82da300fc1b16de96067a8b9540e
 
 #EXTINF:-1 tvg-id="Athletic Eleven Sports 2" group-title="FÚTBOL | INTERNACIONAL", Athletic Eleven Sports 2 · ? · Enlace 1
 acestream://54a4a28882d3cae1ca19de5d4b022ebea40351f9
-#EXTINF:-1 tvg-id="DAZN 1 Alemania" group-title="FÚTBOL | INTERNACIONAL", DAZN 1 Alemania · ? · Enlace 1
-acestream://897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-id="Polsat Sport" group-title="FÚTBOL | INTERNACIONAL", Polsat Sport · Enlace adicional
+acestream://4ce55db7e578ff52a6e526cf610e477464b8a99f
+#EXTINF:-1 tvg-id="beIN SPORTS HD 1 [TR]" group-title="FÚTBOL | INTERNACIONAL", beIN SPORTS HD 1 [TR] · Enlace adicional
+acestream://118416583faa3fb4f03800173429b6b844b43a52
 
 # ===== DEPORTES | BALONCESTO =====
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 720p ** · Enlace 1
 acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 1080p ** · Enlace 2
 acestream://e1e543b882178ea985f27285ec87c698d6553027
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto 2 · 720p * · Enlace 1
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto 2 · 720p * · Enlace 1  NEW
 acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto 3 · 720p * · Enlace 1
 acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e
@@ -409,7 +421,7 @@ acestream://c50472a723a9c8412dc51fc6ae2761e113014b00
 acestream://cd7f8f210268b161f399c626cad5b02678f86f7f
 #EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p * · Enlace 2
 acestream://594d954ecc68f601040630de6671cd648e0964f6
-#EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p ** · Enlace 3
+#EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p ** · Enlace 3  NEW
 acestream://53c92aafb0dabf38c55b6f3d816f5f10a1977db3
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 1080p · Enlace 3
 acestream://44ec6bd666d3e040b20aa38368767fdf6da66bdb
@@ -422,10 +434,36 @@ acestream://e72d03fb9694164317260f684470be9ab781ed95
 #EXTINF:-1 group-title="DEPORTES | BALONCESTO", Мир Баскетбола [RU] · Enlace adicional
 acestream://c4acde347445b0a07a9e8695b4254bee2b2df570
 
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 720p * · Enlace adicional  NEW
+acestream://dd23f050bfa06aa868adbead83abbde73d1bc7b9
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 720p ** · Enlace adicional  NEW
+acestream://8033aae52386138bac76bd7a16b8c1ab67bcd679
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 1080p ** · Enlace adicional 1  NEW
+acestream://f460b9c1b77222ac21b0e148f2b2c07791ce2d5d
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto · 1080p ** · Enlace adicional 2  NEW
+acestream://e5b57c3919b1714f01cb6e5f1812d22aa87bae2b
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto 2 · 1080p ** · Enlace adicional  NEW
+acestream://5bcde9c87de5db0614a77281d6ed437de27a9018
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO", DAZN Baloncesto 2 · 720p * · Enlace adicional  NEW
+acestream://09ee8afc1d9b468d3b470c682cfcacd58a95e273
+#EXTINF:-1 tvg-id="NBA ESPN" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/ESPN.png" group-title="DEPORTES | BALONCESTO", NBA ESPN · 720p * · Enlace adicional  NEW
+acestream://cb5a1f48efe2c30db178955bdc2fddf89d547ab4
+#EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p * · Enlace adicional 1  NEW
+acestream://181701bdaa643087bf99bf9916ede42df6eaf543
+#EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p * · Enlace adicional 2  NEW
+acestream://9821bfd262dd41a791b9cb5175314fa227dc139e
+#EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p ** · Enlace adicional  NEW
+acestream://8a54321894a268fbc5a8622da77f8d2eed7b8c4d
 # ===== DEPORTES | DAZN =====
-#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 1 · 1080p * · Enlace 1
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 1 · 720p · Enlace 1 ⭐
+acestream://c0937096c6fed5b4b85bc25d1f1349b1c82295ed
+#EXTINF:-1 tvg-id="DAZN 2 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 2 Portugal · Enlace adicional ⭐
+acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-id="DAZN 1 España" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 1 España ⭐
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 1 · 1080p * · Enlace 3
 acestream://626f30abf7243049bbb9035218784265976d3108
-#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 1 · 1080p ** · Enlace 2
+#EXTINF:-1 tvg-id="DAZN 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 1 · 1080p ** · Enlace 4
 acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633
 #EXTINF:-1 tvg-id="DAZN 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 2 · 720p ** · Enlace 1
 acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e
@@ -437,6 +475,12 @@ acestream://55616eb11715c5ce83659f28e3aa191f95ff7cef
 acestream://21613b7686a0f8db244638039aa019ccac877005
 #EXTINF:-1 tvg-id="DAZN 4" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | DAZN", DAZN 4 · 1080p * · Enlace 1
 acestream://0d7002051dccb87105798f17d40baf2cc201a1a0
+#EXTINF:-1 tvg-id="DAZN 2 Bar HD [DE]" group-title="DEPORTES | DAZN",DAZN 2 Bar HD [DE] · Enlace adicional ⭐
+acestream://12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1 tvg-id="DAZN2" group-title="DEPORTES | DAZN",DAZN2 · Enlace adicional ⭐
+acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
+#EXTINF:-1 tvg-id="DAZN3" group-title="DEPORTES | DAZN",DAZN3 · Enlace adicional ⭐
+acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
 
 # ===== DEPORTES | EUROSPORT =====
 #EXTINF:-1 tvg-id="Eurosport 1" tvg-logo="https://i.ibb.co/r2Yd7xD/euro1.png" group-title="DEPORTES | EUROSPORT", Eurosport 1 · 1080p * · Enlace 1 ⭐
@@ -495,7 +539,7 @@ acestream://bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
 acestream://edb507e38394d614c9ff55805c9d354ae13210bc
 #EXTINF:-1 tvg-id="beIN Sports 3 [BE]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | INTERNACIONAL", beIN Sports 3 [BE] · Enlace adicional
 acestream://731bd3336ec0986ff9100efe40dbaf1473a22cf8
-#EXTINF:-1 tvg-id="Eleven Sports 2 [BE]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | INTERNACIONAL", Eleven Sports 2 [BE] · Enlace adicional
+#EXTINF:-1 tvg-id="DAZN 2 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | INTERNACIONAL", DAZN 2 Portugal · Enlace adicional ⭐
 acestream://d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 #EXTINF:-1 tvg-id="Eleven Sports 3 [BE]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | INTERNACIONAL", Eleven Sports 3 [BE] · Enlace adicional
 acestream://dae7d1251f069516cc0a9c8f15f6639d2a17df1e
@@ -521,15 +565,13 @@ acestream://fc5089d8e1519872fdf951779ccbca913acc9bce
 acestream://efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", BT Sport 3 [UK] · Enlace adicional
 acestream://5f966c123759de46dff29c379266b7a403452033
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", DAZN1 · Enlace adicional
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", DAZN2 · Enlace adicional
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", DAZN2 · Enlace adicional ⭐
 acestream://b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", DAZN3 · Enlace adicional
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", DAZN3 · Enlace adicional ⭐
 acestream://d1d9ec2361a6ac8edc0b2841866383768cc28df9
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", DAZN4 · Enlace adicional
 acestream://7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", ESPN HD [US] · Enlace adicional
+#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", ESPN HD [US] · Enlace adicional ⭐
 acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", ESPN [BE] · Enlace adicional
 acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
@@ -581,6 +623,10 @@ acestream://ee5cd7316e917f156bf8d176a11da98fe403b0b2
 acestream://fce354f24fe26ca527e2c38b14eb7b0c81f756dd
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", Футбольный HD [RU] · Enlace adicional
 acestream://92f8939c7bff6bcb7e6da39379bb3d7a6a76693f
+#EXTINF:-1 tvg-id="Sky Sport 2 HD [DE]" group-title="DEPORTES | INTERNACIONAL",Sky Sport 2 HD [DE] · Enlace adicional
+acestream://fc9f1f580da8f641a5991d44b399982a3a069f69
+#EXTINF:-1 tvg-id="Sky Sport 1 HD [DE]" group-title="DEPORTES | INTERNACIONAL",Sky Sport 1 HD [DE] · Enlace adicional
+acestream://7c12288663069a12aff58f3f62e8ea47ab78c65d
 
 # ===== DEPORTES | MOVISTAR =====
 #EXTINF:-1 tvg-id="M+ Deportes" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES | MOVISTAR", M+ Deportes · 720p * · Enlace 1
@@ -716,6 +762,8 @@ acestream://9b1fa0be70ab0bcc78182631d2bff80ade31e940
 #EXTINF:-1 group-title="MOTOR | FÓRMULA 1", DAZN F1 HD · Enlace adicional
 acestream://d65257bb934b73647374224fd62d836815804be2
 
+#EXTINF:-1 tvg-id="Sky Sport F1 [DE]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="MOTOR | FÓRMULA 1", Sky Sport F1 [DE] · Enlace adicional ⭐
+acestream://b04372b9543d763bd2dbd2a1842d9723fd080076
 # ===== MOTOR | MOTOGP =====
 #EXTINF:-1 tvg-id="DAZN MotoGP" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR | MOTOGP", DAZN MotoGP · 720p ** · Enlace 1
 acestream://962c7fe92b214b0962459bec921a5cdcc28bcfe3
@@ -826,3 +874,21 @@ acestream://96951e5de62a3e7095a1ed8a191817c8935e7017
 # ===== DEPORTES | CRICKET =====
 #EXTINF:-1 group-title="DEPORTES | CRICKET", Sky Sports Cricket [UK] · Enlace adicional
 acestream://6d95e4b0893e155cc674b84e0763150c445d3ddd
+
+
+# ===== FÚTBOL | PREMIER =====
+
+#EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | PREMIER", Sky Sports Football [UK] · Enlace adicional ⭐
+acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 group-title="FÚTBOL | PREMIER", SkySP PL [UK] · Enlace adicional ⭐
+acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | PREMIER", Sky Sports Main Event [UK] · Enlace adicional ⭐
+acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-id="DAZN 1 España" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | PREMIER", DAZN 1 España ⭐
+acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-id="DAZN 1 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | PREMIER", DAZN 1 Portugal ⭐
+acestream://36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 group-title="FÚTBOL | PREMIER", Premier Sports 1 [UK] · Enlace adicional
+acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
+#EXTINF:-1 tvg-id="Premier Sports 2 UK" group-title="FÚTBOL | PREMIER", Premier Sports 2 UK
+acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
