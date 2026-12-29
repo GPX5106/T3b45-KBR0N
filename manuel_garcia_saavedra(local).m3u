@@ -2,7 +2,7 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
 #EXTVLCOPT:network-caching=1000
 
-# ACTUALIZADO: 27/12/2026
+# ACTUALIZADO: 28/12/2026 22:34:50
 # CATEGORÍAS: 27
 # TOTAL ENTRADAS: 412 (400 Acestream + 12 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
@@ -168,8 +168,6 @@ acestream://2a882697c1122e0b96e7d8751ead9c3633bee2da
 acestream://03ca98771e5977e4e2336a446755b78bc758fd95
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga 4 · 1080p * · Enlace 6
 acestream://bcb1fd32937fd165753d203c01c36b53915f0a42
-#EXTINF:-1 tvg-id="M+ LaLiga Bar" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | LALIGA", M+ LaLiga Bar · 1080p ? · Enlace 1
-acestream://f5b418381a11f4d960430d7527a43de02cf8db
 
 # ===== FÚTBOL | HYPERMOTION =====
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="FÚTBOL | HYPERMOTION", LaLiga TV Hypermotion · 720p ** · Enlace 1  NEW
@@ -580,8 +578,6 @@ acestream://4b4907de51ec11087d4bed5876f2a0c68264f442
 acestream://79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", ESPN2 [US] · Enlace adicional
 acestream://664eb5fe460b96941aed633959a845b185cd8394
-#EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", Eleven Sports 1 [BE] · Enlace adicional
-acestream://36cad67fed5a739757a9db844a551aa845a8d51
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", Eleven Sports 5 [BE] · Enlace adicional
 acestream://4dbe63b44fc4f439f5b634c0d2aa7e0cccad808a
 #EXTINF:-1 group-title="DEPORTES | INTERNACIONAL", Eleven Sports 6 [BE] · Enlace adicional
@@ -724,7 +720,7 @@ acestream://f96f1d150f2005c5040c2c08a31d8d2483c96ebc
 acestream://1e6f2808b5604164736b8cf597744e8ddd4c4faf
 #EXTINF:-1 tvg-id="SuperTennis HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | TENIS", SuperTennis HD · Enlace adicional
 acestream://b58dbf92765976b308695f62dea94b00b40730ee
-#EXTINF:-1 group-title="DEPORTES | TENIS", Tennis Channel HD · Enlace adicional
+#EXTINF:-1 group-title="DEPORTES | TENIS", Tennis Channel HD · Enlace adicional ⭐
 acestream://039fae21c9e7e5214d3d898cba80863e37e623ac
 
 # ===== DEPORTES | TOROS =====
@@ -878,20 +874,5 @@ acestream://96951e5de62a3e7095a1ed8a191817c8935e7017
 #EXTINF:-1 group-title="DEPORTES | CRICKET", Sky Sports Cricket [UK] · Enlace adicional
 acestream://6d95e4b0893e155cc674b84e0763150c445d3ddd
 
-
 # ===== FÚTBOL | PREMIER =====
 
-#EXTINF:-1 group-title="FÚTBOL | PREMIER", SkySP PL [UK] · Enlace adicional ⭐
-acestream://ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-id="Sky Sports Football [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | PREMIER", Sky Sports Football [UK] · Enlace adicional ⭐
-acestream://8dbe2d515e9131fa311353537736f8c94be9b26d
-#EXTINF:-1 tvg-id="Sky Sports Main Event [UK]" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="FÚTBOL | PREMIER", Sky Sports Main Event [UK] · Enlace adicional ⭐
-acestream://eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-id="DAZN 1 España" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | PREMIER", DAZN 1 España ⭐
-acestream://d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-id="DAZN 1 Portugal" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | PREMIER", DAZN 1 Portugal ⭐
-acestream://36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 group-title="FÚTBOL | PREMIER", Premier Sports 1 [UK] · Enlace adicional
-acestream://75a56863b6fe0407ad4305b4d7ee5643c3923565
-#EXTINF:-1 tvg-id="Premier Sports 2 UK" group-title="FÚTBOL | PREMIER", Premier Sports 2 UK
-acestream://4903ca695edb64bc72ae29eb85a5333ba0139537
