@@ -1,14 +1,23 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/refs/heads/master/guiatv.xml,https://epgshare01.online/epgshare01/epg_ripper_NL1.xml.gz,https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml" refresh="3600"
+# ESTA LISTA SE UTILIZA EN GABRIEL ACESTREAM: https://gabriel-acestream.pages.dev/
+# PROYECTO Y DISTRIBUCIÓN: https://github.com/Pinovski/Pinovski-acestream
 #EXTVLCOPT:network-caching=1000
 
-# ACTUALIZADO: 29/12/2026 17:00:18
-# CATEGORÍAS: 26
-# TOTAL ENTRADAS: 401 (401 Acestream + 0 HTTP)
+# ACTUALIZADO: 29/12/2026 22:03:00
+# CATEGORÍAS: 28
+# TOTAL ENTRADAS: 405 (403 Acestream + 2 HTTP)
 # FUENTE: ELCANO (adaptada a estructura Gabriel AceStream)
+# COLABORACIÓN: Grupo de Telegram «Los Cuatro Gatos» — aportación del enlace de M+ Baloncesto 5.
 # ORGANIZACIÓN: bloques contiguos por categoría temática
 # IMPORTACIÓN: enlaces M+ y canales internacionales añadidos como pendientes (?)
 
 # ===== FÚTBOL | LALIGA =====
+#EXTINF:-1 tvg-name="Gabriel AceStream" tvg-logo="https://gabriel-acestream.pages.dev/icons/apple-touch-icon.png" group-title="GABRIEL ACESTREAM · gabriel-acestream.pages.dev", Visita gabriel-acestream.pages.dev
+https://gabriel-acestream.pages.dev/
+#EXTINF:-1 tvg-name="https://gabriel-acestream.pages.dev/" group-title="About",https://gabriel-acestream.pages.dev/
+https://gabriel-acestream.pages.dev/
+
+
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 1080p · Enlace 1 ⭐
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA", DAZN LaLiga 1 · 1080p · Enlace 2
@@ -412,6 +421,15 @@ acestream://6d493da11517de648f00646c3040d1c8fce91f4a
 acestream://d2b46901e81e835371df1e07c1cc15699b46ed52
 #EXTINF:-1 tvg-id="M_Baloncesto_4_1080p_" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", M+ Baloncesto 4 · 1080p ** · Enlace 2
 acestream://a480728284f91ea3dc2a0b710f40b0e42a44dc43
+#EXTINF:-1 group-title="DEPORTES | BALONCESTO", M+ Baloncesto 5 · Enlace 1
+acestream://d846180d0f999ca2bb44986d97574a50cebe90e6
+
+#EXTINF:-1 group-title="DEPORTES | BALONCESTO", M+ Baloncesto 5 · Enlace 2 ⭐
+acestream://c79d5de9b633a9a8625cb3730743a224bba6fe30
+
+#EXTINF:-1 group-title="DEPORTES | BALONCESTO", M+ Baloncesto 5 · Enlace 3
+acestream://2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b
+
 #EXTINF:-1 tvg-id="NBA ESPN" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/ESPN.png" group-title="DEPORTES | BALONCESTO", NBA ESPN · 720p * · Enlace 1
 acestream://c50472a723a9c8412dc51fc6ae2761e113014b00
 #EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO", NBA League Pass · 1080p * · Enlace 1
